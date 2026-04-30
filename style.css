@@ -1,0 +1,23 @@
+h1{
+    color: rgb(238, 229, 229);
+    font-size:50px;
+
+}
+body{
+    background-color: rgb(43, 53, 53);
+    margin: 150px;
+}
+div {
+    width: 400px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: rgb(228, 221, 221);
+    background-image: linear-gradient(to right, rgb(35, 44, 44), rgb(46, 53, 53));
+    align-items: center;
+    display: flex; 
+    justify-content: center;
+    
+}
+<!-- . class #id -->
